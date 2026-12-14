@@ -1,4 +1,4 @@
-**IMG STD 0001:2026 (Working Draft 1)**
+**IMG/WD 0001 (Working Draft 1)**
 
 # Shared World Model for Intelligent Machines
 
@@ -51,7 +51,7 @@
 
 ---
 
-IMG STD 0001:2026 (Working Draft 1)
+IMG/WD 0001 (Working Draft 1)
 
 Shared World Model for Intelligent Machines
 
